@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Pilot 采题",
+  "version": "1.6.6",
+  "minimum_chrome_version": "120",
+  "description": "把菁优网数学、物理、化学的组卷篮和试卷一键发送到 Pilot。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://img.jyeoo.net/*",
+    "https://staticzujuan.xkw.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Pilot 采题"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'"
+  }
+}

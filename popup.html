@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pilot 采题</title>  <script type="module" crossorigin src="/popup.js"></script>
+  <link rel="modulepreload" crossorigin href="/chunks/web-capture-D1OywrNo.js">
+  <link rel="stylesheet" crossorigin href="/popup.css">
+</head><body>
+<header><small>Pilot</small><h1>采题与整卷导入</h1></header>
+<p>在菁优网发送组卷篮或试卷到 Pilot；整卷使用原站下载次数直接入库。</p>
+<label>目标 Pilot<input id="target" list="targets" spellcheck="false" autocomplete="off" placeholder="例如 192.168.252.40:3001"><datalist id="targets"></datalist></label><p class="hint">同事电脑填共享办公页显示的地址；名字打不开时改填 IP。</p>
+<div class="actions"><button id="send" disabled>发送组卷篮到 Pilot</button><button id="send-basket" class="secondary" hidden>发送试卷篮到 Pilot</button></div>
+<p id="status" role="status">正在恢复…</p>
+<section id="paper-panel" hidden><div id="paper-summary" role="status" aria-live="polite"></div><div class="actions"><button id="paper-resume" class="secondary" hidden>继续发送</button><button id="paper-stop" class="secondary" hidden>本卷完成后暂停</button><button id="paper-clear" class="secondary" hidden>清空队列</button></div></section>
+<section id="snapshot" hidden><p id="summary"></p><ol id="items"></ol><div class="actions"><button id="resume" class="secondary">继续上次发送</button><button id="clear" class="secondary">清除本机快照</button></div></section>
+<p class="hint">数学、物理、化学的组卷篮和试卷各自进入对应的 Pilot；每个学科第一次发送时在工具箱设置入库位置，后续直接入库。缺失或受限内容会保留在接收记录中，快照最多24小时。</p></body></html>

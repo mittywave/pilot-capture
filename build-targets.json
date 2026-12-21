@@ -1,0 +1,11 @@
+{
+  "targets": [
+    "http://localhost:3001",
+    "http://127.0.0.1:3001",
+    "http://mittydemacbook-pro.local:3001"
+  ],
+  "imageOrigins": [
+    "https://img.jyeoo.net",
+    "https://staticzujuan.xkw.com"
+  ]
+}
