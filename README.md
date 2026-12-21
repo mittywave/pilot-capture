@@ -7,17 +7,22 @@
 
 ## 安装
 
-1. 拉取仓库：
-   ```bash
-   git clone git@github.com:mittywave/pilot-capture.git
-   ```
-2. 打开 `chrome://extensions`，开启右上角「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择本仓库目录。
+方式一（直接下载 ZIP，无需安装 Git）：
+- 下载 [main.zip](https://github.com/mittywave/pilot-capture/archive/refs/heads/main.zip) 并解压。
+
+方式二（使用 Git，方便后续更新）：
+```bash
+git clone https://github.com/mittywave/pilot-capture.git
+```
+
+然后在 Chrome 打开 `chrome://extensions`：
+1. 开启右上角「开发者模式」。
+2. 点击「加载已解压的扩展程序」，选择解压后或克隆的文件夹。
 
 ## 更新
 
-1. 在本仓库目录执行 `git pull`。
-2. 在 `chrome://extensions` 中点击「Pilot 采题」卡片上的刷新按钮。
+- 使用 Git：在目录中执行 `git pull`，然后在 `chrome://extensions` 点击「Pilot 采题」卡片上的刷新按钮。
+- 使用 ZIP：重新下载 `main.zip` 覆盖解压到同一目录，然后在 `chrome://extensions` 点击刷新按钮。
 
 ## 默认目标地址
 
