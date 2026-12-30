@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Pilot 采题",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "minimum_chrome_version": "120",
   "description": "把菁优网数学、物理、化学的组卷篮和试卷一键发送到 Pilot。",
   "permissions": [
